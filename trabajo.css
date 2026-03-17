@@ -1,0 +1,161 @@
+:root {
+    --wpv-blue: #0A1E5C;
+    --wpv-red: #FF3B30;
+    --wpv-orange: #FF6B00;
+    --text-light: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    color: var(--text-light);
+    background: linear-gradient(
+        135deg,
+        var(--wpv-blue),
+        var(--wpv-red),
+        var(--wpv-orange)
+    );
+}
+
+/* HEADER */
+.header {
+    background: var(--wpv-blue);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.vnl-img {
+    height: 50px;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: var(--wpv-orange);
+}
+
+/* PORTADA (ANTES HERO) */
+.portada {
+    height: 60vh;
+    background: linear-gradient(rgba(10,30,92,0.75), rgba(255,59,48,0.65)),
+                url("https://www.fivb.com/wp-content/uploads/2024/05/101238_en-79.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.portada-text {
+    max-width: 600px;
+}
+
+.portada-text h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.portada-text p {
+    margin-bottom: 20px;
+}
+
+.portada button {
+    background: var(--wpv-orange);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.portada button:hover {
+    background: var(--wpv-red);
+}
+
+/* TARJETAS */
+.contenedor-flex {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card-info {
+    background: rgba(10,30,92,0.75);
+    padding: 25px;
+    border-radius: 10px;
+    width: 280px;
+    text-align: center;
+}
+
+.card-info:hover {
+    background: var(--wpv-orange);
+}
+
+/* GRID */
+.contenedor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.noticia {
+    background: var(--wpv-blue);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.noticia:hover {
+    background: var(--wpv-red);
+}
+
+/* FOOTER */
+.footer {
+    background: var(--wpv-blue);
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contenedor-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contenedor-grid {
+        grid-template-columns: 1fr;
+    }
+}
